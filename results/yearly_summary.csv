@@ -1,0 +1,7 @@
+window,role,out_of_sample,trades,win_rate_pct,profit_factor,total_return_pct,final_capital
+2021,Before training,True,599,44.9,0.84,-80.42,5874.0
+2022,Training,False,516,55.0,1.35,393.85,148154.0
+2023,Training,False,677,50.4,1.09,92.41,57724.0
+2024,Training,False,793,52.7,1.16,653.51,226053.0
+2025,Training / tuning,False,630,54.8,1.17,756.75,257026.0
+Oct 2025 – Sep 2026,After training,True,841,45.9,0.77,-92.35,2296.0
